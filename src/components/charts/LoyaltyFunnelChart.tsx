@@ -19,6 +19,8 @@ export default function LoyaltyFunnelChart({ data, delay = 0 }: { data: any[]; d
           <FunnelChart margin={{ top: 20, right: 20, left: 20, bottom: 20 }}>
             <Tooltip 
               contentStyle={{ background: 'rgba(0,0,0,0.8)', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }}
+              itemStyle={{ color: '#ffffff' }}
+              labelStyle={{ color: '#ffffff' }}
               formatter={(value: any, name: any, props: any) => [value, props.payload.stage]}
             />
             <Funnel dataKey="value" data={chartData} isAnimationActive>
