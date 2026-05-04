@@ -19,7 +19,7 @@ export default function FilterPanel() {
   if (rawData.length === 0) return null;
 
   const productTypes = getUniqueValues(rawData, 'productType');
-  const genders = getUniqueValues(rawData, 'gender');
+  const genders = getUniqueValues(rawData, 'gender').filter(g => !g.toUpperCase().includes('N/A'));
   const paymentMethods = getUniqueValues(rawData, 'paymentMethod');
   const orderStatuses = getUniqueValues(rawData, 'orderStatus');
   const loyaltyOptions = ['Yes', 'No'];

@@ -7,7 +7,7 @@ import GlassCard from '../ui/GlassCard';
 export default function AddonAttachmentChart({ data, delay = 0 }: { data: any; delay?: number }) {
   const chartData = [
     { name: 'With Add-on', value: data.withAddon, color: '#3b82f6' },
-    { name: 'Without Add-on', value: data.withoutAddon, color: 'rgba(255,255,255,0.1)' }
+    { name: 'Without Add-on', value: data.withoutAddon, color: '#bfdbfe' }
   ];
 
   return (
@@ -29,6 +29,8 @@ export default function AddonAttachmentChart({ data, delay = 0 }: { data: any; d
             </Pie>
             <Tooltip 
               contentStyle={{ background: 'rgba(0,0,0,0.8)', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }}
+              itemStyle={{ color: '#fff' }}
+              labelStyle={{ color: '#fff' }}
             />
             <Legend wrapperStyle={{ fontSize: 11 }} />
           </PieChart>

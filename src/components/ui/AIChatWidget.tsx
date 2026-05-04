@@ -132,8 +132,8 @@ export default function AIChatWidget() {
                   <Sparkles size={16} color="#fff" />
                 </div>
                 <div>
-                  <div style={{ fontSize: 13, fontWeight: 700, color: 'var(--text-primary)' }}>AI Analytics Assistant</div>
-                  <div style={{ fontSize: 10, color: '#64748b' }}>Powered by {apiKey ? 'OpenRouter' : 'Local AI'}</div>
+                  <div style={{ fontSize: 13, fontWeight: 700, color: '#ffffff' }}>AI Analytics Assistant</div>
+                  <div style={{ fontSize: 10, color: '#94a3b8' }}>Powered by {apiKey ? 'OpenRouter' : 'Local AI'}</div>
                 </div>
               </div>
               <div style={{ display: 'flex', gap: 6 }}>
@@ -144,7 +144,7 @@ export default function AIChatWidget() {
                   title="API Key"
                   style={{
                     background: 'rgba(255, 42, 75, 0.1)', border: 'none',
-                    borderRadius: 6, padding: 6, cursor: 'pointer', color: 'var(--text-secondary)',
+                    borderRadius: 6, padding: 6, cursor: 'pointer', color: '#e2e8f0',
                   }}
                 >
                   <Zap size={14} />
@@ -155,7 +155,7 @@ export default function AIChatWidget() {
                   onClick={() => setChatOpen(false)}
                   style={{
                     background: 'rgba(255, 42, 75, 0.1)', border: 'none',
-                    borderRadius: 6, padding: 6, cursor: 'pointer', color: 'var(--text-secondary)',
+                    borderRadius: 6, padding: 6, cursor: 'pointer', color: '#e2e8f0',
                   }}
                 >
                   <X size={14} />
@@ -172,7 +172,7 @@ export default function AIChatWidget() {
                   exit={{ height: 0, opacity: 0 }}
                   style={{ padding: '10px 16px', borderBottom: '1px solid var(--glass-border)', overflow: 'hidden' }}
                 >
-                  <div style={{ fontSize: 10, color: 'var(--text-muted)', marginBottom: 6 }}>
+                  <div style={{ fontSize: 10, color: '#94a3b8', marginBottom: 6 }}>
                     OpenRouter API Key (optional — works without it)
                   </div>
                   <div style={{ display: 'flex', gap: 6 }}>
@@ -185,7 +185,7 @@ export default function AIChatWidget() {
                         flex: 1, background: 'rgba(10, 4, 6, 0.8)',
                         border: '1px solid var(--glass-border)',
                         borderRadius: 6, padding: '6px 10px',
-                        color: 'var(--text-primary)', fontSize: 11, outline: 'none',
+                        color: '#ffffff', fontSize: 11, outline: 'none',
                       }}
                     />
                     <button onClick={saveApiKey} style={{
@@ -205,10 +205,10 @@ export default function AIChatWidget() {
               {chatMessages.length === 0 && (
                 <div style={{ textAlign: 'center', padding: '20px 0' }}>
                   <Sparkles size={32} color="var(--accent-1)" style={{ margin: '0 auto 12px' }} />
-                  <div style={{ fontSize: 14, fontWeight: 600, color: 'var(--text-primary)', marginBottom: 4 }}>
+                  <div style={{ fontSize: 14, fontWeight: 600, color: '#ffffff', marginBottom: 4 }}>
                     Ask me about your data
                   </div>
-                  <div style={{ fontSize: 11, color: 'var(--text-muted)', marginBottom: 16 }}>
+                  <div style={{ fontSize: 11, color: '#94a3b8', marginBottom: 16 }}>
                     I analyze the currently filtered dataset in real-time
                   </div>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
@@ -222,7 +222,7 @@ export default function AIChatWidget() {
                           background: 'rgba(255, 42, 75, 0.05)',
                           border: '1px solid var(--glass-border)',
                           borderRadius: 10, padding: '8px 14px',
-                          color: 'var(--text-secondary)', fontSize: 12,
+                          color: '#e2e8f0', fontSize: 12,
                           cursor: 'pointer', textAlign: 'left',
                           transition: 'all 0.2s ease',
                         }}
@@ -281,7 +281,7 @@ export default function AIChatWidget() {
                   flex: 1, background: 'rgba(10, 4, 6, 0.8)',
                   border: '1px solid var(--glass-border)',
                   borderRadius: 12, padding: '10px 14px',
-                  color: 'var(--text-primary)', fontSize: 13, outline: 'none',
+                  color: '#ffffff', fontSize: 13, outline: 'none',
                   fontFamily: 'var(--font-sans)', caretColor: 'var(--accent-1)',
                 }}
               />

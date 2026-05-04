@@ -18,6 +18,8 @@ export default function ProductRatingChart({ data, delay = 0 }: { data: any[]; d
             <YAxis domain={[0, 5]} tick={{ fill: '#f59e0b', fontSize: 11 }} />
             <Tooltip 
               contentStyle={{ background: 'rgba(0,0,0,0.8)', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }}
+              itemStyle={{ color: '#fff' }}
+              labelStyle={{ color: '#fff' }}
               formatter={(value: any) => [value, 'Avg Rating']}
             />
             <Bar dataKey="avgRating" radius={[4, 4, 0, 0]}>
